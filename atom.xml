@@ -6,7 +6,7 @@
   <link href="https://chunkai.blog/atom.xml" rel="self"/>
   
   <link href="https://chunkai.blog/"/>
-  <updated>2026-05-27T02:36:34.387Z</updated>
+  <updated>2026-12-31T15:47:46.519Z</updated>
   <id>https://chunkai.blog/</id>
   
   <author>
@@ -15,6 +15,23 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>回顧 2026 年</title>
+    <link href="https://chunkai.blog/2026/12/31/2026-year-in-review/"/>
+    <id>https://chunkai.blog/2026/12/31/2026-year-in-review/</id>
+    <published>2026-12-31T14:52:47.000Z</published>
+    <updated>2026-12-31T15:47:46.519Z</updated>
+    
+    
+    <summary type="html">回顧 2026 年出版第二本 Node.js 著作、使用 Coding Agent 後的工作變化、個人投資的新嘗試，以及對 2027 年的展望。</summary>
+    
+    
+    
+    <category term="生活札記" scheme="https://chunkai.blog/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
+    
+    
+  </entry>
   
   <entry>
     <title>Ghost 自架筆記：Zeabur 部署與 Resend SMTP 設定</title>
@@ -432,23 +449,6 @@
     
     
     <category term="順勢交易" scheme="https://chunkai.blog/tags/%E9%A0%86%E5%8B%A2%E4%BA%A4%E6%98%93/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>回顧 2021 年</title>
-    <link href="https://chunkai.blog/2021/12/31/2021-year-in-review/"/>
-    <id>https://chunkai.blog/2021/12/31/2021-year-in-review/</id>
-    <published>2021-12-31T11:58:37.000Z</published>
-    <updated>2026-05-19T04:12:02.223Z</updated>
-    
-    
-    <summary type="html">回顧 2021 年在遠距工作、行情系統開發、金融證照、主動投資部位放大與職涯節奏上的變化，並整理下一年度目標。</summary>
-    
-    
-    
-    <category term="生活札記" scheme="https://chunkai.blog/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
-    
     
   </entry>
   
