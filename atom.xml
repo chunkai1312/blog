@@ -3,11 +3,11 @@
   <title>Chunkai&#39;s 網記網錄</title>
   
   <subtitle>My Life, My Style.</subtitle>
-  <link href="https://chunkai.blog/atom.xml" rel="self"/>
+  <link href="https://blog.chunkai.tw/atom.xml" rel="self"/>
   
-  <link href="https://chunkai.blog/"/>
+  <link href="https://blog.chunkai.tw/"/>
   <updated>2026-12-31T15:47:46.519Z</updated>
-  <id>https://chunkai.blog/</id>
+  <id>https://blog.chunkai.tw/</id>
   
   <author>
     <name>Chun-Kai Wang</name>
@@ -18,8 +18,8 @@
   
   <entry>
     <title>回顧 2026 年</title>
-    <link href="https://chunkai.blog/2026/12/31/2026-year-in-review/"/>
-    <id>https://chunkai.blog/2026/12/31/2026-year-in-review/</id>
+    <link href="https://blog.chunkai.tw/2026/12/31/2026-year-in-review/"/>
+    <id>https://blog.chunkai.tw/2026/12/31/2026-year-in-review/</id>
     <published>2026-12-31T14:52:47.000Z</published>
     <updated>2026-12-31T15:47:46.519Z</updated>
     
@@ -28,15 +28,15 @@
     
     
     
-    <category term="生活札記" scheme="https://chunkai.blog/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
+    <category term="生活札記" scheme="https://blog.chunkai.tw/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
     
     
   </entry>
   
   <entry>
     <title>Ghost 自架筆記：Zeabur 部署與 Resend SMTP 設定</title>
-    <link href="https://chunkai.blog/2026/05/27/deploy-ghost-on-zeabur-with-resend/"/>
-    <id>https://chunkai.blog/2026/05/27/deploy-ghost-on-zeabur-with-resend/</id>
+    <link href="https://blog.chunkai.tw/2026/05/27/deploy-ghost-on-zeabur-with-resend/"/>
+    <id>https://blog.chunkai.tw/2026/05/27/deploy-ghost-on-zeabur-with-resend/</id>
     <published>2026-05-27T01:28:29.000Z</published>
     <updated>2026-05-27T02:36:34.387Z</updated>
     
@@ -45,23 +45,23 @@
     
     
     
-    <category term="技術分享" scheme="https://chunkai.blog/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
+    <category term="技術分享" scheme="https://blog.chunkai.tw/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
     
     
-    <category term="Ghost" scheme="https://chunkai.blog/tags/Ghost/"/>
+    <category term="Ghost" scheme="https://blog.chunkai.tw/tags/Ghost/"/>
     
-    <category term="Zeabur" scheme="https://chunkai.blog/tags/Zeabur/"/>
+    <category term="Zeabur" scheme="https://blog.chunkai.tw/tags/Zeabur/"/>
     
-    <category term="Resend" scheme="https://chunkai.blog/tags/Resend/"/>
+    <category term="Resend" scheme="https://blog.chunkai.tw/tags/Resend/"/>
     
-    <category term="SMTP" scheme="https://chunkai.blog/tags/SMTP/"/>
+    <category term="SMTP" scheme="https://blog.chunkai.tw/tags/SMTP/"/>
     
   </entry>
   
   <entry>
     <title>《Node.js生成式AI應用開發實戰》：從探索到落地的生成式 AI 開發實踐</title>
-    <link href="https://chunkai.blog/2026/05/01/nodejs-generative-ai-practical-guide/"/>
-    <id>https://chunkai.blog/2026/05/01/nodejs-generative-ai-practical-guide/</id>
+    <link href="https://blog.chunkai.tw/2026/05/01/nodejs-generative-ai-practical-guide/"/>
+    <id>https://blog.chunkai.tw/2026/05/01/nodejs-generative-ai-practical-guide/</id>
     <published>2026-05-01T13:21:18.000Z</published>
     <updated>2026-05-27T02:27:05.458Z</updated>
     
@@ -70,15 +70,15 @@
     
     
     
-    <category term="生活札記" scheme="https://chunkai.blog/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
+    <category term="生活札記" scheme="https://blog.chunkai.tw/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
     
     
   </entry>
   
   <entry>
     <title>回顧 2025 年</title>
-    <link href="https://chunkai.blog/2025/12/31/2025-year-in-review/"/>
-    <id>https://chunkai.blog/2025/12/31/2025-year-in-review/</id>
+    <link href="https://blog.chunkai.tw/2025/12/31/2025-year-in-review/"/>
+    <id>https://blog.chunkai.tw/2025/12/31/2025-year-in-review/</id>
     <published>2025-12-31T10:00:00.000Z</published>
     <updated>2026-05-19T04:12:02.226Z</updated>
     
@@ -87,15 +87,15 @@
     
     
     
-    <category term="生活札記" scheme="https://chunkai.blog/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
+    <category term="生活札記" scheme="https://blog.chunkai.tw/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
     
     
   </entry>
   
   <entry>
     <title>使用 Firecrawl 產生網站的 llms.txt</title>
-    <link href="https://chunkai.blog/2025/07/29/firecrawl-generate-llms-txt/"/>
-    <id>https://chunkai.blog/2025/07/29/firecrawl-generate-llms-txt/</id>
+    <link href="https://blog.chunkai.tw/2025/07/29/firecrawl-generate-llms-txt/"/>
+    <id>https://blog.chunkai.tw/2025/07/29/firecrawl-generate-llms-txt/</id>
     <published>2025-07-29T08:10:02.000Z</published>
     <updated>2026-05-19T04:12:02.226Z</updated>
     
@@ -104,19 +104,19 @@
     
     
     
-    <category term="技術分享" scheme="https://chunkai.blog/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
+    <category term="技術分享" scheme="https://blog.chunkai.tw/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
     
     
-    <category term="llms.txt" scheme="https://chunkai.blog/tags/llms-txt/"/>
+    <category term="llms.txt" scheme="https://blog.chunkai.tw/tags/llms-txt/"/>
     
-    <category term="firecrawl" scheme="https://chunkai.blog/tags/firecrawl/"/>
+    <category term="firecrawl" scheme="https://blog.chunkai.tw/tags/firecrawl/"/>
     
   </entry>
   
   <entry>
     <title>Redis 記憶體不夠用怎麼辦？瞭解 LRU、LFU 與快取淘汰策略</title>
-    <link href="https://chunkai.blog/2025/03/18/redis-cache-eviction-lru-lfu/"/>
-    <id>https://chunkai.blog/2025/03/18/redis-cache-eviction-lru-lfu/</id>
+    <link href="https://blog.chunkai.tw/2025/03/18/redis-cache-eviction-lru-lfu/"/>
+    <id>https://blog.chunkai.tw/2025/03/18/redis-cache-eviction-lru-lfu/</id>
     <published>2025-03-18T08:19:35.000Z</published>
     <updated>2026-05-19T04:12:02.226Z</updated>
     
@@ -125,25 +125,25 @@
     
     
     
-    <category term="技術分享" scheme="https://chunkai.blog/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
+    <category term="技術分享" scheme="https://blog.chunkai.tw/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
     
     
-    <category term="redis" scheme="https://chunkai.blog/tags/redis/"/>
+    <category term="redis" scheme="https://blog.chunkai.tw/tags/redis/"/>
     
-    <category term="cache-eviction" scheme="https://chunkai.blog/tags/cache-eviction/"/>
+    <category term="cache-eviction" scheme="https://blog.chunkai.tw/tags/cache-eviction/"/>
     
-    <category term="lru" scheme="https://chunkai.blog/tags/lru/"/>
+    <category term="lru" scheme="https://blog.chunkai.tw/tags/lru/"/>
     
-    <category term="lfu" scheme="https://chunkai.blog/tags/lfu/"/>
+    <category term="lfu" scheme="https://blog.chunkai.tw/tags/lfu/"/>
     
-    <category term="backend-engineering" scheme="https://chunkai.blog/tags/backend-engineering/"/>
+    <category term="backend-engineering" scheme="https://blog.chunkai.tw/tags/backend-engineering/"/>
     
   </entry>
   
   <entry>
     <title>《基礎架構即程式碼》：從基礎架構管理到軟體工程思維</title>
-    <link href="https://chunkai.blog/2025/02/26/infrastructure-as-code/"/>
-    <id>https://chunkai.blog/2025/02/26/infrastructure-as-code/</id>
+    <link href="https://blog.chunkai.tw/2025/02/26/infrastructure-as-code/"/>
+    <id>https://blog.chunkai.tw/2025/02/26/infrastructure-as-code/</id>
     <published>2025-02-25T16:59:46.000Z</published>
     <updated>2026-05-19T04:12:02.226Z</updated>
     
@@ -152,21 +152,21 @@
     
     
     
-    <category term="閱讀筆記" scheme="https://chunkai.blog/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
+    <category term="閱讀筆記" scheme="https://blog.chunkai.tw/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
     
     
-    <category term="DevOps" scheme="https://chunkai.blog/tags/DevOps/"/>
+    <category term="DevOps" scheme="https://blog.chunkai.tw/tags/DevOps/"/>
     
-    <category term="Infrastructure" scheme="https://chunkai.blog/tags/Infrastructure/"/>
+    <category term="Infrastructure" scheme="https://blog.chunkai.tw/tags/Infrastructure/"/>
     
-    <category term="IaC" scheme="https://chunkai.blog/tags/IaC/"/>
+    <category term="IaC" scheme="https://blog.chunkai.tw/tags/IaC/"/>
     
   </entry>
   
   <entry>
     <title>Node Cluster IPC：讓 Node.js 行程間通訊更簡單</title>
-    <link href="https://chunkai.blog/2025/01/03/node-cluster-ipc/"/>
-    <id>https://chunkai.blog/2025/01/03/node-cluster-ipc/</id>
+    <link href="https://blog.chunkai.tw/2025/01/03/node-cluster-ipc/"/>
+    <id>https://blog.chunkai.tw/2025/01/03/node-cluster-ipc/</id>
     <published>2025-01-03T15:30:00.000Z</published>
     <updated>2026-05-19T04:12:02.225Z</updated>
     
@@ -175,23 +175,23 @@
     
     
     
-    <category term="技術分享" scheme="https://chunkai.blog/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
+    <category term="技術分享" scheme="https://blog.chunkai.tw/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
     
     
-    <category term="NodeJS" scheme="https://chunkai.blog/tags/NodeJS/"/>
+    <category term="NodeJS" scheme="https://blog.chunkai.tw/tags/NodeJS/"/>
     
-    <category term="Cluster" scheme="https://chunkai.blog/tags/Cluster/"/>
+    <category term="Cluster" scheme="https://blog.chunkai.tw/tags/Cluster/"/>
     
-    <category term="IPC" scheme="https://chunkai.blog/tags/IPC/"/>
+    <category term="IPC" scheme="https://blog.chunkai.tw/tags/IPC/"/>
     
-    <category term="Process" scheme="https://chunkai.blog/tags/Process/"/>
+    <category term="Process" scheme="https://blog.chunkai.tw/tags/Process/"/>
     
   </entry>
   
   <entry>
     <title>回顧 2024 年</title>
-    <link href="https://chunkai.blog/2024/12/31/2024-year-in-review/"/>
-    <id>https://chunkai.blog/2024/12/31/2024-year-in-review/</id>
+    <link href="https://blog.chunkai.tw/2024/12/31/2024-year-in-review/"/>
+    <id>https://blog.chunkai.tw/2024/12/31/2024-year-in-review/</id>
     <published>2024-12-31T15:12:39.000Z</published>
     <updated>2026-05-19T04:12:02.225Z</updated>
     
@@ -200,15 +200,15 @@
     
     
     
-    <category term="生活札記" scheme="https://chunkai.blog/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
+    <category term="生活札記" scheme="https://blog.chunkai.tw/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
     
     
   </entry>
   
   <entry>
     <title>《逆轉勝：2004波士頓紅襪傳奇之役》：見證棒球史上偉大的逆轉</title>
-    <link href="https://chunkai.blog/2024/11/03/the-comeback-2004-boston-red-sox/"/>
-    <id>https://chunkai.blog/2024/11/03/the-comeback-2004-boston-red-sox/</id>
+    <link href="https://blog.chunkai.tw/2024/11/03/the-comeback-2004-boston-red-sox/"/>
+    <id>https://blog.chunkai.tw/2024/11/03/the-comeback-2004-boston-red-sox/</id>
     <published>2024-11-03T15:19:24.000Z</published>
     <updated>2026-05-19T04:12:02.225Z</updated>
     
@@ -217,21 +217,21 @@
     
     
     
-    <category term="影片賞析" scheme="https://chunkai.blog/categories/%E5%BD%B1%E7%89%87%E8%B3%9E%E6%9E%90/"/>
+    <category term="影片賞析" scheme="https://blog.chunkai.tw/categories/%E5%BD%B1%E7%89%87%E8%B3%9E%E6%9E%90/"/>
     
     
-    <category term="美國職棒" scheme="https://chunkai.blog/tags/%E7%BE%8E%E5%9C%8B%E8%81%B7%E6%A3%92/"/>
+    <category term="美國職棒" scheme="https://blog.chunkai.tw/tags/%E7%BE%8E%E5%9C%8B%E8%81%B7%E6%A3%92/"/>
     
-    <category term="波士頓紅襪" scheme="https://chunkai.blog/tags/%E6%B3%A2%E5%A3%AB%E9%A0%93%E7%B4%85%E8%A5%AA/"/>
+    <category term="波士頓紅襪" scheme="https://blog.chunkai.tw/tags/%E6%B3%A2%E5%A3%AB%E9%A0%93%E7%B4%85%E8%A5%AA/"/>
     
-    <category term="貝比魯斯魔咒" scheme="https://chunkai.blog/tags/%E8%B2%9D%E6%AF%94%E9%AD%AF%E6%96%AF%E9%AD%94%E5%92%92/"/>
+    <category term="貝比魯斯魔咒" scheme="https://blog.chunkai.tw/tags/%E8%B2%9D%E6%AF%94%E9%AD%AF%E6%96%AF%E9%AD%94%E5%92%92/"/>
     
   </entry>
   
   <entry>
     <title>《股市循環的選股時機》：從利率、經濟和市場的角度解讀股市循環</title>
-    <link href="https://chunkai.blog/2024/05/19/souba-cycle-no-miwakekata-shinsoban-meigara-sentaku-to-baibai-no-timing/"/>
-    <id>https://chunkai.blog/2024/05/19/souba-cycle-no-miwakekata-shinsoban-meigara-sentaku-to-baibai-no-timing/</id>
+    <link href="https://blog.chunkai.tw/2024/05/19/souba-cycle-no-miwakekata-shinsoban-meigara-sentaku-to-baibai-no-timing/"/>
+    <id>https://blog.chunkai.tw/2024/05/19/souba-cycle-no-miwakekata-shinsoban-meigara-sentaku-to-baibai-no-timing/</id>
     <published>2024-05-19T09:33:28.000Z</published>
     <updated>2026-05-19T04:12:02.225Z</updated>
     
@@ -240,21 +240,21 @@
     
     
     
-    <category term="閱讀筆記" scheme="https://chunkai.blog/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
+    <category term="閱讀筆記" scheme="https://blog.chunkai.tw/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
     
     
-    <category term="景氣循環" scheme="https://chunkai.blog/tags/%E6%99%AF%E6%B0%A3%E5%BE%AA%E7%92%B0/"/>
+    <category term="景氣循環" scheme="https://blog.chunkai.tw/tags/%E6%99%AF%E6%B0%A3%E5%BE%AA%E7%92%B0/"/>
     
-    <category term="股市循環" scheme="https://chunkai.blog/tags/%E8%82%A1%E5%B8%82%E5%BE%AA%E7%92%B0/"/>
+    <category term="股市循環" scheme="https://blog.chunkai.tw/tags/%E8%82%A1%E5%B8%82%E5%BE%AA%E7%92%B0/"/>
     
-    <category term="週期投資" scheme="https://chunkai.blog/tags/%E9%80%B1%E6%9C%9F%E6%8A%95%E8%B3%87/"/>
+    <category term="週期投資" scheme="https://blog.chunkai.tw/tags/%E9%80%B1%E6%9C%9F%E6%8A%95%E8%B3%87/"/>
     
   </entry>
   
   <entry>
     <title>槓桿 ETF 投資法：回測實證 00631L 槓桿投資策略</title>
-    <link href="https://chunkai.blog/2024/05/13/leveraged-investing-backtest/"/>
-    <id>https://chunkai.blog/2024/05/13/leveraged-investing-backtest/</id>
+    <link href="https://blog.chunkai.tw/2024/05/13/leveraged-investing-backtest/"/>
+    <id>https://blog.chunkai.tw/2024/05/13/leveraged-investing-backtest/</id>
     <published>2024-05-13T15:42:28.000Z</published>
     <updated>2026-05-19T04:12:02.225Z</updated>
     
@@ -263,27 +263,27 @@
     
     
     
-    <category term="投資理財" scheme="https://chunkai.blog/categories/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/"/>
+    <category term="投資理財" scheme="https://blog.chunkai.tw/categories/%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1/"/>
     
     
-    <category term="槓桿投資法" scheme="https://chunkai.blog/tags/%E6%A7%93%E6%A1%BF%E6%8A%95%E8%B3%87%E6%B3%95/"/>
+    <category term="槓桿投資法" scheme="https://blog.chunkai.tw/tags/%E6%A7%93%E6%A1%BF%E6%8A%95%E8%B3%87%E6%B3%95/"/>
     
-    <category term="槓桿ETF" scheme="https://chunkai.blog/tags/%E6%A7%93%E6%A1%BFETF/"/>
+    <category term="槓桿ETF" scheme="https://blog.chunkai.tw/tags/%E6%A7%93%E6%A1%BFETF/"/>
     
-    <category term="元大台灣50正二" scheme="https://chunkai.blog/tags/%E5%85%83%E5%A4%A7%E5%8F%B0%E7%81%A350%E6%AD%A3%E4%BA%8C/"/>
+    <category term="元大台灣50正二" scheme="https://blog.chunkai.tw/tags/%E5%85%83%E5%A4%A7%E5%8F%B0%E7%81%A350%E6%AD%A3%E4%BA%8C/"/>
     
-    <category term="元大台灣50" scheme="https://chunkai.blog/tags/%E5%85%83%E5%A4%A7%E5%8F%B0%E7%81%A350/"/>
+    <category term="元大台灣50" scheme="https://blog.chunkai.tw/tags/%E5%85%83%E5%A4%A7%E5%8F%B0%E7%81%A350/"/>
     
-    <category term="00631L" scheme="https://chunkai.blog/tags/00631L/"/>
+    <category term="00631L" scheme="https://blog.chunkai.tw/tags/00631L/"/>
     
-    <category term="0050" scheme="https://chunkai.blog/tags/0050/"/>
+    <category term="0050" scheme="https://blog.chunkai.tw/tags/0050/"/>
     
   </entry>
   
   <entry>
     <title>穿越三國戰場：《三國志戰役事典：魏蜀吳最著名的74場戰役》閱讀筆記</title>
-    <link href="https://chunkai.blog/2024/05/05/the-battle-encyclopedia-of-the-three-kingdoms/"/>
-    <id>https://chunkai.blog/2024/05/05/the-battle-encyclopedia-of-the-three-kingdoms/</id>
+    <link href="https://blog.chunkai.tw/2024/05/05/the-battle-encyclopedia-of-the-three-kingdoms/"/>
+    <id>https://blog.chunkai.tw/2024/05/05/the-battle-encyclopedia-of-the-three-kingdoms/</id>
     <published>2024-05-05T08:44:49.000Z</published>
     <updated>2026-05-19T04:12:02.225Z</updated>
     
@@ -292,23 +292,23 @@
     
     
     
-    <category term="閱讀筆記" scheme="https://chunkai.blog/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
+    <category term="閱讀筆記" scheme="https://blog.chunkai.tw/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
     
     
-    <category term="歷史" scheme="https://chunkai.blog/tags/%E6%AD%B7%E5%8F%B2/"/>
+    <category term="歷史" scheme="https://blog.chunkai.tw/tags/%E6%AD%B7%E5%8F%B2/"/>
     
-    <category term="三國" scheme="https://chunkai.blog/tags/%E4%B8%89%E5%9C%8B/"/>
+    <category term="三國" scheme="https://blog.chunkai.tw/tags/%E4%B8%89%E5%9C%8B/"/>
     
-    <category term="三國志" scheme="https://chunkai.blog/tags/%E4%B8%89%E5%9C%8B%E5%BF%97/"/>
+    <category term="三國志" scheme="https://blog.chunkai.tw/tags/%E4%B8%89%E5%9C%8B%E5%BF%97/"/>
     
-    <category term="三國演義" scheme="https://chunkai.blog/tags/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/"/>
+    <category term="三國演義" scheme="https://blog.chunkai.tw/tags/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/"/>
     
   </entry>
   
   <entry>
     <title>再讀《投資金律》：建立必勝投資組合的四大關鍵和十八堂必修課</title>
-    <link href="https://chunkai.blog/2024/02/14/the-four-pillars-of-investing/"/>
-    <id>https://chunkai.blog/2024/02/14/the-four-pillars-of-investing/</id>
+    <link href="https://blog.chunkai.tw/2024/02/14/the-four-pillars-of-investing/"/>
+    <id>https://blog.chunkai.tw/2024/02/14/the-four-pillars-of-investing/</id>
     <published>2024-02-14T09:25:42.000Z</published>
     <updated>2026-05-19T04:12:02.224Z</updated>
     
@@ -317,19 +317,19 @@
     
     
     
-    <category term="閱讀筆記" scheme="https://chunkai.blog/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
+    <category term="閱讀筆記" scheme="https://blog.chunkai.tw/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
     
     
-    <category term="指數投資" scheme="https://chunkai.blog/tags/%E6%8C%87%E6%95%B8%E6%8A%95%E8%B3%87/"/>
+    <category term="指數投資" scheme="https://blog.chunkai.tw/tags/%E6%8C%87%E6%95%B8%E6%8A%95%E8%B3%87/"/>
     
-    <category term="投資金律" scheme="https://chunkai.blog/tags/%E6%8A%95%E8%B3%87%E9%87%91%E5%BE%8B/"/>
+    <category term="投資金律" scheme="https://blog.chunkai.tw/tags/%E6%8A%95%E8%B3%87%E9%87%91%E5%BE%8B/"/>
     
   </entry>
   
   <entry>
     <title>再讀《漫步華爾街》：超越股市漲跌的成功投資策略</title>
-    <link href="https://chunkai.blog/2024/02/12/a-random-walk-down-wall-street/"/>
-    <id>https://chunkai.blog/2024/02/12/a-random-walk-down-wall-street/</id>
+    <link href="https://blog.chunkai.tw/2024/02/12/a-random-walk-down-wall-street/"/>
+    <id>https://blog.chunkai.tw/2024/02/12/a-random-walk-down-wall-street/</id>
     <published>2024-02-12T14:19:44.000Z</published>
     <updated>2026-05-19T04:12:02.224Z</updated>
     
@@ -338,25 +338,25 @@
     
     
     
-    <category term="閱讀筆記" scheme="https://chunkai.blog/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
+    <category term="閱讀筆記" scheme="https://blog.chunkai.tw/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
     
     
-    <category term="指數投資" scheme="https://chunkai.blog/tags/%E6%8C%87%E6%95%B8%E6%8A%95%E8%B3%87/"/>
+    <category term="指數投資" scheme="https://blog.chunkai.tw/tags/%E6%8C%87%E6%95%B8%E6%8A%95%E8%B3%87/"/>
     
-    <category term="磐石理論" scheme="https://chunkai.blog/tags/%E7%A3%90%E7%9F%B3%E7%90%86%E8%AB%96/"/>
+    <category term="磐石理論" scheme="https://blog.chunkai.tw/tags/%E7%A3%90%E7%9F%B3%E7%90%86%E8%AB%96/"/>
     
-    <category term="空中樓閣理論" scheme="https://chunkai.blog/tags/%E7%A9%BA%E4%B8%AD%E6%A8%93%E9%96%A3%E7%90%86%E8%AB%96/"/>
+    <category term="空中樓閣理論" scheme="https://blog.chunkai.tw/tags/%E7%A9%BA%E4%B8%AD%E6%A8%93%E9%96%A3%E7%90%86%E8%AB%96/"/>
     
-    <category term="基本面分析" scheme="https://chunkai.blog/tags/%E5%9F%BA%E6%9C%AC%E9%9D%A2%E5%88%86%E6%9E%90/"/>
+    <category term="基本面分析" scheme="https://blog.chunkai.tw/tags/%E5%9F%BA%E6%9C%AC%E9%9D%A2%E5%88%86%E6%9E%90/"/>
     
-    <category term="技術面分析" scheme="https://chunkai.blog/tags/%E6%8A%80%E8%A1%93%E9%9D%A2%E5%88%86%E6%9E%90/"/>
+    <category term="技術面分析" scheme="https://blog.chunkai.tw/tags/%E6%8A%80%E8%A1%93%E9%9D%A2%E5%88%86%E6%9E%90/"/>
     
   </entry>
   
   <entry>
     <title>回顧 2023 年</title>
-    <link href="https://chunkai.blog/2023/12/31/2023-year-in-review/"/>
-    <id>https://chunkai.blog/2023/12/31/2023-year-in-review/</id>
+    <link href="https://blog.chunkai.tw/2023/12/31/2023-year-in-review/"/>
+    <id>https://blog.chunkai.tw/2023/12/31/2023-year-in-review/</id>
     <published>2023-12-30T16:26:46.000Z</published>
     <updated>2026-05-19T04:12:02.224Z</updated>
     
@@ -365,15 +365,15 @@
     
     
     
-    <category term="生活札記" scheme="https://chunkai.blog/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
+    <category term="生活札記" scheme="https://blog.chunkai.tw/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
     
     
   </entry>
   
   <entry>
     <title>NestJS x Fugle API x LINE Notify：打造股票交易訊號通知系統</title>
-    <link href="https://chunkai.blog/2023/11/28/trading-signal-notifier/"/>
-    <id>https://chunkai.blog/2023/11/28/trading-signal-notifier/</id>
+    <link href="https://blog.chunkai.tw/2023/11/28/trading-signal-notifier/"/>
+    <id>https://blog.chunkai.tw/2023/11/28/trading-signal-notifier/</id>
     <published>2023-11-27T16:00:00.000Z</published>
     <updated>2026-05-19T04:12:02.224Z</updated>
     
@@ -382,23 +382,23 @@
     
     
     
-    <category term="技術分享" scheme="https://chunkai.blog/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
+    <category term="技術分享" scheme="https://blog.chunkai.tw/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
     
     
-    <category term="NodeJS" scheme="https://chunkai.blog/tags/NodeJS/"/>
+    <category term="NodeJS" scheme="https://blog.chunkai.tw/tags/NodeJS/"/>
     
-    <category term="NestJS" scheme="https://chunkai.blog/tags/NestJS/"/>
+    <category term="NestJS" scheme="https://blog.chunkai.tw/tags/NestJS/"/>
     
-    <category term="Fugle API" scheme="https://chunkai.blog/tags/Fugle-API/"/>
+    <category term="Fugle API" scheme="https://blog.chunkai.tw/tags/Fugle-API/"/>
     
-    <category term="LINE Notify" scheme="https://chunkai.blog/tags/LINE-Notify/"/>
+    <category term="LINE Notify" scheme="https://blog.chunkai.tw/tags/LINE-Notify/"/>
     
   </entry>
   
   <entry>
     <title>HonKit：GitBook 的替代方案</title>
-    <link href="https://chunkai.blog/2023/04/20/honkit-a-gitbook-alternative/"/>
-    <id>https://chunkai.blog/2023/04/20/honkit-a-gitbook-alternative/</id>
+    <link href="https://blog.chunkai.tw/2023/04/20/honkit-a-gitbook-alternative/"/>
+    <id>https://blog.chunkai.tw/2023/04/20/honkit-a-gitbook-alternative/</id>
     <published>2023-04-19T18:38:28.000Z</published>
     <updated>2026-05-19T04:12:02.223Z</updated>
     
@@ -407,19 +407,19 @@
     
     
     
-    <category term="技術分享" scheme="https://chunkai.blog/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
+    <category term="技術分享" scheme="https://blog.chunkai.tw/categories/%E6%8A%80%E8%A1%93%E5%88%86%E4%BA%AB/"/>
     
     
-    <category term="GitBook" scheme="https://chunkai.blog/tags/GitBook/"/>
+    <category term="GitBook" scheme="https://blog.chunkai.tw/tags/GitBook/"/>
     
-    <category term="HonKit" scheme="https://chunkai.blog/tags/HonKit/"/>
+    <category term="HonKit" scheme="https://blog.chunkai.tw/tags/HonKit/"/>
     
   </entry>
   
   <entry>
     <title>回顧 2022 年</title>
-    <link href="https://chunkai.blog/2022/12/31/2022-year-in-review/"/>
-    <id>https://chunkai.blog/2022/12/31/2022-year-in-review/</id>
+    <link href="https://blog.chunkai.tw/2022/12/31/2022-year-in-review/"/>
+    <id>https://blog.chunkai.tw/2022/12/31/2022-year-in-review/</id>
     <published>2022-12-31T14:41:22.000Z</published>
     <updated>2026-05-19T04:12:02.223Z</updated>
     
@@ -428,15 +428,15 @@
     
     
     
-    <category term="生活札記" scheme="https://chunkai.blog/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
+    <category term="生活札記" scheme="https://blog.chunkai.tw/categories/%E7%94%9F%E6%B4%BB%E6%9C%AD%E8%A8%98/"/>
     
     
   </entry>
   
   <entry>
     <title>《順勢交易：多空策略實作指引》：專業交易員如何複利致富和管理風險</title>
-    <link href="https://chunkai.blog/2022/03/28/the-trend-following-bible/"/>
-    <id>https://chunkai.blog/2022/03/28/the-trend-following-bible/</id>
+    <link href="https://blog.chunkai.tw/2022/03/28/the-trend-following-bible/"/>
+    <id>https://blog.chunkai.tw/2022/03/28/the-trend-following-bible/</id>
     <published>2022-03-28T15:43:05.000Z</published>
     <updated>2026-05-19T04:12:02.223Z</updated>
     
@@ -445,10 +445,10 @@
     
     
     
-    <category term="閱讀筆記" scheme="https://chunkai.blog/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
+    <category term="閱讀筆記" scheme="https://blog.chunkai.tw/categories/%E9%96%B1%E8%AE%80%E7%AD%86%E8%A8%98/"/>
     
     
-    <category term="順勢交易" scheme="https://chunkai.blog/tags/%E9%A0%86%E5%8B%A2%E4%BA%A4%E6%98%93/"/>
+    <category term="順勢交易" scheme="https://blog.chunkai.tw/tags/%E9%A0%86%E5%8B%A2%E4%BA%A4%E6%98%93/"/>
     
   </entry>
   

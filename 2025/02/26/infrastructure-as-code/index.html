@@ -22,11 +22,11 @@
     <meta name="description" content="整理《基礎架構即程式碼》的閱讀心得，從腳本管理走向系統化 IaC，思考如何用軟體工程方法維護可測試、可重複的基礎架構。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="《基礎架構即程式碼》：從基礎架構管理到軟體工程思維">
-<meta property="og:url" content="https://chunkai.blog/2025/02/26/infrastructure-as-code/index.html">
+<meta property="og:url" content="https://blog.chunkai.tw/2025/02/26/infrastructure-as-code/index.html">
 <meta property="og:site_name" content="Chunkai&#39;s 網記網錄">
 <meta property="og:description" content="整理《基礎架構即程式碼》的閱讀心得，從腳本管理走向系統化 IaC，思考如何用軟體工程方法維護可測試、可重複的基礎架構。">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:image" content="https://chunkai.blog/2025/02/26/infrastructure-as-code/cover.png">
+<meta property="og:image" content="https://blog.chunkai.tw/2025/02/26/infrastructure-as-code/cover.png">
 <meta property="article:published_time" content="2025-02-25T16:59:46.000Z">
 <meta property="article:modified_time" content="2026-05-19T04:12:02.226Z">
 <meta property="article:author" content="Chun-Kai Wang">
@@ -34,7 +34,7 @@
 <meta property="article:tag" content="Infrastructure">
 <meta property="article:tag" content="IaC">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://chunkai.blog/2025/02/26/infrastructure-as-code/cover.png">
+<meta name="twitter:image" content="https://blog.chunkai.tw/2025/02/26/infrastructure-as-code/cover.png">
   
   
   
@@ -76,7 +76,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"chunkai.blog","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":"G-8RVRZNZSQE"},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"blog.chunkai.tw","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":"G-8RVRZNZSQE"},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -359,7 +359,7 @@
   <div class="license-box my-3">
     <div class="license-title">
       <div>《基礎架構即程式碼》：從基礎架構管理到軟體工程思維</div>
-      <div>https://chunkai.blog/2025/02/26/infrastructure-as-code/</div>
+      <div>https://blog.chunkai.tw/2025/02/26/infrastructure-as-code/</div>
     </div>
     <div class="license-meta">
       
@@ -434,7 +434,7 @@
     
       <script type="text/javascript">
         var disqus_config = function() {
-          this.page.url = 'https://chunkai.blog/2025/02/26/infrastructure-as-code/';
+          this.page.url = 'https://blog.chunkai.tw/2025/02/26/infrastructure-as-code/';
           this.page.identifier = '/2025/02/26/infrastructure-as-code/';
         };
         Fluid.utils.loadComments('#disqus_thread', function() {
